@@ -7,11 +7,6 @@
 [![CodeQL](https://github.com/metanull/inventory-app/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/metanull/inventory-app/actions/workflows/github-code-scanning/codeql)
 [![Dependabot](https://github.com/metanull/inventory-app/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/metanull/inventory-app/actions/workflows/dependabot/dependabot-updates)
 
-## Instances:
-
-- **Backend app**: [https://inventory.museumwnf.org/web](https://inventory.museumwnf.org/web)
-- **Client app**: [https://inventory.museumwnf.org/cli](https://inventory.museumwnf.org/cli)
-
 ## References:
 
 Read more on our github pages:
